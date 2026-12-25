@@ -2504,9 +2504,12 @@ input {
   .packet-card img {
     height: 210px;
   }
+  .sw-poster-top {
+    height: 235px;
+  }
   .sw-poster-portrait {
-    width: 170px;
-    height: 170px;
+    width: 100%;
+    height: 100%;
   }
 }
 
